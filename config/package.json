@@ -1,0 +1,15 @@
+{
+  "build": "sr87-07d25b",
+  "stack": [
+    "typescript",
+    "php",
+    "csharp"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 376,
+  "rev": "b2rk-9ccb"
+}
