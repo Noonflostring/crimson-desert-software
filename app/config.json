@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "CrimsonDesertSoftware": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.1"
+  },
+  "rev": "b238-1e83"
+}
